@@ -296,8 +296,10 @@
                                                 "email" to email,
                                                 "totalFallos" to 0,
                                                 "totalAciertos" to 0,
-                                                "foto" to "smurf.jpg",
-                                                "amigos" to emptyList<String>()
+                                                "foto" to "https://firebasestorage.googleapis.com/v0/b/urfungui.appspot.com/o/usuarios%2Fsmurf.jpg?alt=media&token=REMOVED",
+                                                "amigos" to emptyList<String>(),
+                                                "solicitudAmistad" to emptyList<String>()
+
                                             )
 
                                             // Agregar los datos a Firestore
