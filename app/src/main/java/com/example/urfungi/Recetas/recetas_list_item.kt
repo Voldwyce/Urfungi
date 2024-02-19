@@ -177,32 +177,48 @@ fun RecetasSetasListItem(receta: Recetas) {
                             color = Color.Black
                         )
                         Text(
-                            text = receta.Preparacion,
+                            text = receta.Descripcion,
                             textAlign = TextAlign.Justify,
                             fontWeight = FontWeight.SemiBold
                         )
                         Spacer(modifier = Modifier.height(12.dp))
+
                         Text(
-                            text = "Nombre cientifico",
+                            text = "Ingredientes",
                             fontWeight = FontWeight.Bold,
                             color = Color.Black
                         )
                         Text(text = receta.Ingredientes, fontWeight = FontWeight.SemiBold)
+
                         Spacer(modifier = Modifier.height(12.dp))
-                        Text(text = "Estación", fontWeight = FontWeight.Bold, color = Color.Black)
-                        Text(text = receta.Ingredientes, fontWeight = FontWeight.SemiBold)
+
+                        Text(
+                            text = "Preparacion",
+                            fontWeight = FontWeight.Bold,
+                            color = Color.Black
+                        )
+                        Text(text = receta.Preparacion, fontWeight = FontWeight.SemiBold)
+
+                        Spacer(modifier = Modifier.height(12.dp))
+
+                        Text(
+                            text = "Tiempo preparacion",
+                            fontWeight = FontWeight.Bold,
+                            color = Color.Black
+                        )
+                        Text(text = receta.TiempoPreparacion, fontWeight = FontWeight.SemiBold)
                     }
                 }
             }
         }
     }
 }
+
 fun filterSetasRecetas(recetas: List<Recetas>, query: String): List<Recetas> {
-    // Ajustar criterios según la estructura de datos de tu receta
     return recetas.filter {
-        it.NombreReceta.contains(query, ignoreCase = true) ||
+        it.NombreReceta.contains(query, ignoreCase = true) /*||
                 it.Descripcion.contains(query, ignoreCase = true) ||
                 it.Ingredientes.contains(query, ignoreCase = true) ||
-                it.Preparacion.contains(query, ignoreCase = true)
+                it.Preparacion.contains(query, ignoreCase = true) */
     }
 }
