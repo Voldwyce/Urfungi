@@ -68,7 +68,7 @@ fun WeatherApp() {
                 )
                 IconButton(onClick = {
                     CoroutineScope(Dispatchers.IO).launch {
-                        val data = fetchWeather(city, "***REMOVED***")
+                        val data = fetchWeather(city, "")
                         withContext(Dispatchers.Main) {
                             weatherData = data
                         }
