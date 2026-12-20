@@ -2,7 +2,7 @@
 
 <img src="./docs/logo.png" width="140" alt="UrFungi logo" />
 
-# 🍄 UrFungi
+# UrFungi
 
 A social Android app for mushroom foragers: share your finds on a map, learn to identify species, cook them and chat with other foragers.
 
